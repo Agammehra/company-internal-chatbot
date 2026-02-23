@@ -1,0 +1,11 @@
+quarter,department,budget_usd,actual_usd,variance_pct,status
+Q1 2024,Engineering,900000,950000,5.56,Over Budget
+Q1 2024,Marketing,600000,580000,-3.33,Under Budget
+Q1 2024,HR,300000,295000,-1.67,Under Budget
+Q1 2024,Sales,450000,470000,4.44,Over Budget
+Q1 2024,G&A,500000,480000,-4.00,Under Budget
+Q2 2024,Engineering,950000,0,0,Planned
+Q2 2024,Marketing,650000,0,0,Planned
+Q2 2024,HR,320000,0,0,Planned
+Q2 2024,Sales,500000,0,0,Planned
+Q2 2024,G&A,520000,0,0,Planned
